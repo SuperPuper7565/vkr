@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1750" height="914" viewBox="0 0 1750 914" font-family="Segoe UI, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="a0" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#46617e"/></marker></defs>
+<defs><marker id="a1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#b45309"/></marker></defs>
+<rect x="300" y="93" width="1122" height="766" fill="#f9fbfe" stroke="#69829d" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="315" y="115.9" font-size="14" fill="#48627d" text-anchor="start" font-weight="700">API [Container Boundary]</text>
+<text x="42" y="39.6" font-size="26" fill="#18395d" text-anchor="start" font-weight="700">C4-L3 · Компоненты API</text>
+<text x="42" y="66.3" font-size="15" fill="#18395d" text-anchor="start" font-weight="400">UC-07 · Формирование черновика расписания на неделю</text>
+<text x="42" y="900.3" font-size="15" fill="#91420a" text-anchor="start" font-weight="400">Жёлтый фон — реализация UC-07. Оранжевые стрелки — связи сценария.   Остальные элементы показывают контекст из ЛР2.</text>
+<rect x="34" y="250" width="208" height="106" rx="9" fill="#dbeafe" stroke="#6c98ca" stroke-width="1.5"/>
+<text x="138" y="280.1" font-size="16" fill="#142c4b" text-anchor="middle" font-weight="700">Веб-приложение</text>
+<text x="138" y="297.7" font-size="12" fill="#415972" text-anchor="middle" font-weight="400">[Container: SPA] React</text>
+<text x="138" y="316.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">Сценарии клиента</text>
+<text x="138" y="335.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">и специалиста</text>
+<rect x="34" y="462" width="208" height="115" rx="9" fill="#dbeafe" stroke="#6c98ca" stroke-width="1.5"/>
+<text x="138" y="506.1" font-size="16" fill="#142c4b" text-anchor="middle" font-weight="700">Telegram-адаптер</text>
+<text x="138" y="523.7" font-size="12" fill="#415972" text-anchor="middle" font-weight="400">[Container] Java / Spring</text>
+<text x="138" y="542.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">Карточка и действия клиента</text>
+<rect x="340" y="350" width="237" height="130" rx="9" fill="#fff1c9" stroke="#b45309" stroke-width="3"/>
+<text x="458.5" y="392.1" font-size="16" fill="#142c4b" text-anchor="middle" font-weight="700">REST-контроллеры</text>
+<text x="458.5" y="409.7" font-size="12" fill="#415972" text-anchor="middle" font-weight="400">[Component] Spring MVC</text>
+<text x="458.5" y="428.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">Принимают запросы веба и бота</text>
+<text x="458.5" y="447.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">и возвращают ответы</text>
+<rect x="340" y="145" width="237" height="116" rx="9" fill="#fff1c9" stroke="#b45309" stroke-width="3"/>
+<text x="458.5" y="180.1" font-size="16" fill="#142c4b" text-anchor="middle" font-weight="700">Контроль доступа</text>
+<text x="458.5" y="197.7" font-size="12" fill="#415972" text-anchor="middle" font-weight="400">[Component] Spring Security</text>
+<text x="458.5" y="216.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">Проверяет роль специалиста</text>
+<text x="458.5" y="235.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">и доступ к расписанию • NFR-04</text>
+<rect x="340" y="654" width="237" height="115" rx="9" fill="#e9f2ff" stroke="#81a8d7" stroke-width="1.5"/>
+<text x="458.5" y="679.1" font-size="16" fill="#142c4b" text-anchor="middle" font-weight="700">Планировщик напоминаний</text>
+<text x="458.5" y="696.7" font-size="12" fill="#415972" text-anchor="middle" font-weight="400">[Component] Spring Scheduling</text>
+<text x="458.5" y="715.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">По воскресеньям запускает</text>
+<text x="458.5" y="734.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">подготовку напоминаний</text>
+<text x="458.5" y="753.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">FR-16</text>
+<rect x="750" y="130" width="265" height="120" rx="9" fill="#e9f2ff" stroke="#81a8d7" stroke-width="1.5"/>
+<text x="882.5" y="167.1" font-size="16" fill="#142c4b" text-anchor="middle" font-weight="700">Расписание и слоты</text>
+<text x="882.5" y="184.7" font-size="12" fill="#415972" text-anchor="middle" font-weight="400">[Component] Java / Spring</text>
+<text x="882.5" y="203.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">Поиск, недоступность, экспорт, сводка</text>
+<text x="882.5" y="222.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">FR-01/02/09/11/13/15</text>
+<rect x="750" y="304" width="265" height="120" rx="9" fill="#e9f2ff" stroke="#81a8d7" stroke-width="1.5"/>
+<text x="882.5" y="331.6" font-size="16" fill="#142c4b" text-anchor="middle" font-weight="700">Запись и предложения</text>
+<text x="882.5" y="349.2" font-size="12" fill="#415972" text-anchor="middle" font-weight="400">[Component] Spring Transactions</text>
+<text x="882.5" y="368.4" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">Регулярные записи,</text>
+<text x="882.5" y="387.4" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">посещения, резервы</text>
+<text x="882.5" y="406.4" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">FR-03–06/14/16/17/19/20</text>
+<rect x="750" y="504" width="265" height="120" rx="9" fill="#fff1c9" stroke="#b45309" stroke-width="3"/>
+<text x="882.5" y="531.6" font-size="16" fill="#142c4b" text-anchor="middle" font-weight="700">Планирование недели</text>
+<text x="882.5" y="549.2" font-size="12" fill="#415972" text-anchor="middle" font-weight="400">[Component] Java / Spring</text>
+<text x="882.5" y="568.4" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">Planner (домен) подбирает слоты</text>
+<text x="882.5" y="587.4" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">или назначения с учётом занятости</text>
+<text x="882.5" y="606.4" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">и предпочтений • FR-07</text>
+<rect x="750" y="710" width="265" height="120" rx="9" fill="#e9f2ff" stroke="#81a8d7" stroke-width="1.5"/>
+<text x="882.5" y="747.1" font-size="16" fill="#142c4b" text-anchor="middle" font-weight="700">Подбор специалиста</text>
+<text x="882.5" y="764.7" font-size="12" fill="#415972" text-anchor="middle" font-weight="400">[Component] Java / Spring</text>
+<text x="882.5" y="783.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">Ранжирует и ставит задачу на отправку</text>
+<text x="882.5" y="802.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">FR-10/12</text>
+<rect x="1160" y="125" width="225" height="119" rx="9" fill="#e9f2ff" stroke="#81a8d7" stroke-width="1.5"/>
+<text x="1272.5" y="161.6" font-size="16" fill="#142c4b" text-anchor="middle" font-weight="700">Правила бронирования</text>
+<text x="1272.5" y="179.2" font-size="12" fill="#415972" text-anchor="middle" font-weight="400">[Component] Java</text>
+<text x="1272.5" y="198.4" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">Проверяет пересечения и статусы</text>
+<text x="1272.5" y="217.4" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">FR-04–06/17/19/20</text>
+<rect x="1160" y="310" width="225" height="119" rx="9" fill="#e9f2ff" stroke="#81a8d7" stroke-width="1.5"/>
+<text x="1272.5" y="346.6" font-size="16" fill="#142c4b" text-anchor="middle" font-weight="700">Публикатор заданий</text>
+<text x="1272.5" y="364.2" font-size="12" fill="#415972" text-anchor="middle" font-weight="400">[Component] Spring JDBC</text>
+<text x="1272.5" y="383.4" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">Предложения, подбор,</text>
+<text x="1272.5" y="402.4" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">освобождение слотов • FR-12/14</text>
+<rect x="1160" y="690" width="225" height="134" rx="9" fill="#fff1c9" stroke="#b45309" stroke-width="3"/>
+<text x="1272.5" y="734.1" font-size="16" fill="#142c4b" text-anchor="middle" font-weight="700">Репозитории</text>
+<text x="1272.5" y="751.7" font-size="12" fill="#415972" text-anchor="middle" font-weight="400">[Component] Spring JDBC</text>
+<text x="1272.5" y="770.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">Читают учётные записи и слоты,</text>
+<text x="1272.5" y="789.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">сохраняют черновики</text>
+<rect x="1505" y="507" width="213" height="122" rx="9" fill="#dcefe9" stroke="#6e9e91" stroke-width="1.5"/>
+<text x="1611.5" y="545.1" font-size="16" fill="#142c4b" text-anchor="middle" font-weight="700">База данных</text>
+<text x="1611.5" y="562.7" font-size="12" fill="#415972" text-anchor="middle" font-weight="400">[Container] PostgreSQL</text>
+<text x="1611.5" y="581.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">Учётные записи, занятость,</text>
+<text x="1611.5" y="600.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">предпочтения и черновики</text>
+
+
+
+<polyline points="577,370 615,370 615,197 750,197" fill="none" stroke="#46617e" stroke-width="1.55" marker-end="url(#a0)"/>
+<polyline points="577,397 641,397 641,350 750,350" fill="none" stroke="#46617e" stroke-width="1.55" marker-end="url(#a0)"/>
+<polyline points="577,434 641,434 641,558 750,558" fill="none" stroke="#b45309" stroke-width="2.7" marker-end="url(#a1)"/>
+<polyline points="577,460 608,460 608,765 750,765" fill="none" stroke="#46617e" stroke-width="1.55" marker-end="url(#a0)"/>
+<polyline points="577,693 718,693 718,399 750,399" fill="none" stroke="#46617e" stroke-width="1.55" marker-end="url(#a0)"/>
+<polyline points="801,504 801,424" fill="none" stroke="#46617e" stroke-width="1.55" marker-end="url(#a0)"/>
+<polyline points="1015,328 1139,328 1139,181 1160,181" fill="none" stroke="#46617e" stroke-width="1.55" marker-end="url(#a0)"/>
+<polyline points="1015,374 1160,374" fill="none" stroke="#46617e" stroke-width="1.55" marker-end="url(#a0)"/>
+<polyline points="1015,235 1036,235 1036,709 1160,709" fill="none" stroke="#46617e" stroke-width="1.55" marker-end="url(#a0)"/>
+<polyline points="1015,409 1063,409 1063,738 1160,738" fill="none" stroke="#46617e" stroke-width="1.55" marker-end="url(#a0)"/>
+<polyline points="1015,570 1090,570 1090,767 1160,767" fill="none" stroke="#b45309" stroke-width="2.7" marker-end="url(#a1)"/>
+<polyline points="1015,801 1160,801" fill="none" stroke="#46617e" stroke-width="1.55" marker-end="url(#a0)"/>
+<polyline points="1015,719 1130,719 1130,641 1266,641 1266,429" fill="none" stroke="#46617e" stroke-width="1.55" marker-end="url(#a0)"/>
+<polyline points="1385,363 1608,363 1608,507" fill="none" stroke="#46617e" stroke-width="1.55" marker-end="url(#a0)"/>
+<polyline points="1385,733 1608,733 1608,629" fill="none" stroke="#b45309" stroke-width="2.7" marker-end="url(#a1)"/>
+
+
+
+<rect x="615.1" y="158" width="117.8" height="32" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="674" y="171.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">Ведёт расписание</text>
+<text x="674" y="184.8" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">Вызов методов</text>
+<rect x="628.3" y="292" width="97.39999999999999" height="46" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="677" y="305.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">Выполняет</text>
+<text x="677" y="319.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">запись</text>
+<text x="677" y="332.9" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">Вызов методов</text>
+<rect x="617.3" y="497" width="97.39999999999999" height="46" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="666" y="510.2" font-size="12" fill="#91420a" text-anchor="middle" font-weight="700">Запрашивает</text>
+<text x="666" y="524.2" font-size="12" fill="#91420a" text-anchor="middle" font-weight="700">черновик</text>
+<text x="666" y="537.9" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">Вызов методов</text>
+<rect x="604.3" y="778" width="131.39999999999998" height="32" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="670" y="791.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">Запрашивает подбор</text>
+<text x="670" y="804.9" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">Вызов методов</text>
+<rect x="617.3" y="627" width="97.39999999999999" height="46" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="666" y="640.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">Готовит</text>
+<text x="666" y="654.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">напоминание</text>
+<text x="666" y="667.9" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">Вызов методов</text>
+<rect x="826.3" y="434" width="165.4" height="60" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="909" y="447.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">Передаёт одобренные</text>
+<text x="909" y="461.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">назначения для проверки</text>
+<text x="909" y="475.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">и резервирования</text>
+<text x="909" y="488.9" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">Вызов методов</text>
+<rect x="1022.7" y="143" width="124.6" height="32" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="1085" y="156.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">Проверяет правила</text>
+<text x="1085" y="169.8" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">Вызов методов</text>
+<rect x="1033.9" y="334" width="104.2" height="32" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="1086" y="347.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">Ставит задания</text>
+<text x="1086" y="360.9" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">Вызов методов</text>
+<rect x="1034.3" y="249" width="97.39999999999999" height="46" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="1083" y="262.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">Ведёт</text>
+<text x="1083" y="276.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">доступность</text>
+<text x="1083" y="289.9" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">Вызов методов</text>
+<rect x="1053.3" y="449" width="97.39999999999999" height="32" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="1102" y="462.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">Ведёт записи</text>
+<text x="1102" y="475.9" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">Вызов методов</text>
+<rect x="1053.5" y="595" width="111" height="32" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="1109" y="608.2" font-size="12" fill="#91420a" text-anchor="middle" font-weight="700">Ведёт черновики</text>
+<text x="1109" y="621.9" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">Вызов методов</text>
+<rect x="1032.9" y="812" width="104.2" height="46" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="1085" y="825.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">Читает профили</text>
+<text x="1085" y="839.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">и слоты</text>
+<text x="1085" y="852.9" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">Вызов методов</text>
+<rect x="1176.5" y="589" width="179" height="32" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="1266" y="602.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">Ставит задание по подбору</text>
+<text x="1266" y="615.9" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">Вызов методов</text>
+<rect x="1495.3" y="378" width="97.39999999999999" height="32" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="1544" y="391.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">Пишет задания</text>
+<text x="1544" y="404.9" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">SQL / JDBC</text>
+<rect x="1442.7" y="745" width="124.6" height="32" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="1505" y="758.2" font-size="12" fill="#91420a" text-anchor="middle" font-weight="700">Выполняет запросы</text>
+<text x="1505" y="771.9" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">SQL / JDBC</text>
+<polyline points="225,356 225,380 340,380" fill="none" stroke="#b45309" stroke-width="3" marker-end="url(#a1)"/>
+<polyline points="225,462 225,441 340,441" fill="none" stroke="#46617e" stroke-width="2" marker-end="url(#a0)"/>
+<polyline points="374,350 374,261" fill="none" stroke="#b45309" stroke-width="3" marker-end="url(#a1)"/>
+<polyline points="560,145 560,116 1404,116 1404,666 1345,666 1345,690" fill="none" stroke="#b45309" stroke-width="3" marker-end="url(#a1)"/>
+<text x="125" y="378" font-size="12" font-weight="600" fill="#91420a" text-anchor="middle">Запрашивает черновик</text>
+<text x="125" y="394" font-size="12" font-weight="600" fill="#233c59" text-anchor="middle">HTTPS / REST</text>
+<text x="125" y="431" font-size="12" font-weight="600" fill="#233c59" text-anchor="middle">Передаёт действия клиента</text>
+<text x="125" y="447" font-size="12" font-weight="600" fill="#233c59" text-anchor="middle">HTTPS / REST</text>
+<text x="479" y="302" font-size="12" font-weight="600" fill="#91420a" text-anchor="middle">Проверяет право доступа</text>
+<text x="479" y="319" font-size="12" font-weight="600" fill="#91420a" text-anchor="middle">к расписанию</text>
+<text x="965" y="108" font-size="12" font-weight="600" fill="#91420a" text-anchor="middle">Запрашивает учётную запись, роль и идентификатор специалиста</text>
+</svg>

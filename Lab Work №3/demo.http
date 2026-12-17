@@ -1,0 +1,35 @@
+@api = http://127.0.0.1:8080/api/specialists
+
+### 201 — Егор в 10, Анна в 11, Мария в 13
+POST {{api}}/1/drafts?week=2027-01-11&mode=ASSIGN
+Authorization: Basic yuri demo-week
+X-Draft-Request: 1
+
+### 201 — свободные окна 101, 102, 104
+POST {{api}}/1/drafts?week=2027-01-11&mode=FREE
+Authorization: Basic yuri demo-week
+X-Draft-Request: 1
+
+### 403 — чужое расписание
+POST {{api}}/2/drafts?week=2027-01-11&mode=FREE
+Authorization: Basic yuri demo-week
+X-Draft-Request: 1
+
+### 400 — вторник
+POST {{api}}/1/drafts?week=2027-01-12&mode=ASSIGN
+Authorization: Basic yuri demo-week
+X-Draft-Request: 1
+
+### 401 — без авторизации
+POST {{api}}/1/drafts?week=2027-01-11&mode=FREE
+X-Draft-Request: 1
+
+### 201 — у Алексея единственное окно уже занято
+POST {{api}}/2/drafts?week=2027-01-11&mode=FREE
+Authorization: Basic alexey demo-week
+X-Draft-Request: 1
+
+### 403 — Алексей запрашивает календарь Юрия
+POST {{api}}/1/drafts?week=2027-01-11&mode=FREE
+Authorization: Basic alexey demo-week
+X-Draft-Request: 1
