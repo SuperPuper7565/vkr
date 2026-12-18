@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="904" viewBox="0 0 1500 904" font-family="Segoe UI, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<defs><marker id="a0" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#46617e"/></marker></defs>
+<defs><marker id="a1" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5L0 10Z" fill="#b45309"/></marker></defs>
+<rect x="44" y="318" width="1000" height="528" fill="#f9fbfe" stroke="#69829d" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="538" y="340.9" font-size="14" fill="#48627d" text-anchor="start" font-weight="700">Веб-сервис индивидуального обслуживания [System Boundary]</text>
+<text x="42" y="39.6" font-size="26" fill="#18395d" text-anchor="start" font-weight="700">C4-L2 · Контейнеры</text>
+<text x="42" y="66.3" font-size="15" fill="#18395d" text-anchor="start" font-weight="400">UC-07 · Формирование черновика расписания на неделю</text>
+<text x="42" y="890.3" font-size="15" fill="#91420a" text-anchor="start" font-weight="400">Жёлтый фон — реализация UC-07. Оранжевые стрелки — связи сценария.   Остальные элементы показывают контекст из ЛР2.</text>
+<rect x="94" y="384" width="303" height="124" rx="9" fill="#dbeafe" stroke="#6c98ca" stroke-width="1.5"/>
+<text x="245.5" y="423.1" font-size="16" fill="#142c4b" text-anchor="middle" font-weight="700">Веб-приложение</text>
+<text x="245.5" y="440.7" font-size="12" fill="#415972" text-anchor="middle" font-weight="400">[Container: SPA] React / TypeScript</text>
+<text x="245.5" y="459.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">График, подбор и запись</text>
+<text x="245.5" y="478.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">Сборка Vite, размещение Nginx</text>
+<rect x="641" y="384" width="348" height="124" rx="9" fill="#fff1c9" stroke="#b45309" stroke-width="3"/>
+<text x="815" y="423.1" font-size="16" fill="#142c4b" text-anchor="middle" font-weight="700">API</text>
+<text x="815" y="440.7" font-size="12" fill="#415972" text-anchor="middle" font-weight="400">[Container: API] Java 25 / Spring Boot 3</text>
+<text x="815" y="459.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">Формирует недельный черновик</text>
+<text x="815" y="478.9" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">по запросу специалиста</text>
+<rect x="94" y="677" width="303" height="129" rx="9" fill="#dcefe9" stroke="#6e9e91" stroke-width="1.5"/>
+<text x="245.5" y="718.6" font-size="16" fill="#142c4b" text-anchor="middle" font-weight="700">База данных</text>
+<text x="245.5" y="736.2" font-size="12" fill="#415972" text-anchor="middle" font-weight="400">[Container: Database] PostgreSQL</text>
+<text x="245.5" y="755.4" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">Хранит расписание, занятость,</text>
+<text x="245.5" y="774.4" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">предпочтения, черновики,</text>
+<text x="245.5" y="793.4" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">учётные записи</text>
+<rect x="641" y="677" width="348" height="129" rx="9" fill="#dbeafe" stroke="#6c98ca" stroke-width="1.5"/>
+<text x="815" y="718.6" font-size="16" fill="#142c4b" text-anchor="middle" font-weight="700">Telegram-адаптер</text>
+<text x="815" y="736.2" font-size="12" fill="#415972" text-anchor="middle" font-weight="400">[Container: Bot Adapter] Java 25 / Spring Boot 3</text>
+<text x="815" y="755.4" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">Принимает команды и нажатия кнопок,</text>
+<text x="815" y="774.4" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">вызывает API и отправляет сообщения</text>
+<rect x="1221" y="677" width="244" height="129" rx="9" fill="#eef1f5" stroke="#8b99a9" stroke-width="1.5"/>
+<text x="1343" y="718.6" font-size="16" fill="#142c4b" text-anchor="middle" font-weight="700">Telegram Bot API</text>
+<text x="1343" y="736.2" font-size="12" fill="#415972" text-anchor="middle" font-weight="400">[External System]</text>
+<text x="1343" y="755.4" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">Передаёт команды и нажатия,</text>
+<text x="1343" y="774.4" font-size="12.5" fill="#142c4b" text-anchor="middle" font-weight="400">доставляет сообщения</text>
+<polyline points="397,447 641,447" fill="none" stroke="#b45309" stroke-width="2.7" marker-end="url(#a1)"/>
+<polyline points="712,508 712,603 250,603 250,677" fill="none" stroke="#b45309" stroke-width="2.7" marker-end="url(#a1)"/>
+<polyline points="805,677 805,508" fill="none" stroke="#46617e" stroke-width="1.55" marker-end="url(#a0)"/>
+<polyline points="641,739 397,739" fill="none" stroke="#46617e" stroke-width="1.55" marker-end="url(#a0)"/>
+<polyline points="989,719 1221,719" fill="none" stroke="#46617e" stroke-width="1.55" marker-end="url(#a0)"/>
+<polyline points="1221,785 989,785" fill="none" stroke="#46617e" stroke-width="1.55" marker-end="url(#a0)"/>
+<rect x="444.5" y="406" width="145" height="32" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="517" y="419.2" font-size="12" fill="#91420a" text-anchor="middle" font-weight="700">Запрашивает черновик</text>
+<text x="517" y="432.8" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">HTTPS / REST</text>
+<rect x="334.3" y="561" width="301.4" height="32" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="485" y="574.2" font-size="12" fill="#91420a" text-anchor="middle" font-weight="700">Читает исходные данные и сохраняет черновик</text>
+<text x="485" y="587.9" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">SQL / JDBC</text>
+<rect x="833.7" y="576" width="158.6" height="32" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="913" y="589.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">Вызывает операции бота</text>
+<text x="913" y="602.9" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">HTTPS / REST</text>
+<rect x="412.5" y="699" width="213" height="32" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="519" y="712.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">Читает задания и пишет статусы</text>
+<text x="519" y="725.9" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">SQL / JDBC</text>
+<rect x="1032.5" y="675" width="145" height="32" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="1105" y="688.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">Отправляет сообщения</text>
+<text x="1105" y="701.9" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">HTTPS</text>
+<rect x="1012.1" y="742" width="185.79999999999998" height="32" rx="3" fill="white" stroke="none" stroke-width="0"/>
+<text x="1105" y="755.2" font-size="12" fill="#233c59" text-anchor="middle" font-weight="700">Передаёт команды и нажатия</text>
+<text x="1105" y="768.9" font-size="11" fill="#48627d" text-anchor="middle" font-weight="400">HTTPS webhook</text>
+<rect x="94" y="100" width="300" height="92" rx="18" fill="#163e68"/><text x="244" y="129" font-size="17" font-weight="700" fill="white" text-anchor="middle">Специалист</text><text x="244" y="149" font-size="12" fill="#dbeafe" text-anchor="middle">[Person]</text><text x="244" y="173" font-size="13" fill="white" text-anchor="middle">Планирует неделю и публикует окна</text>
+<rect x="1120" y="100" width="300" height="92" rx="18" fill="#163e68"/><text x="1270" y="129" font-size="17" font-weight="700" fill="white" text-anchor="middle">Клиент</text><text x="1270" y="149" font-size="12" fill="#dbeafe" text-anchor="middle">[Person]</text><text x="1270" y="173" font-size="13" fill="white" text-anchor="middle">Выбирает время и подтверждает посещения</text>
+<polyline points="196,192 196,384" fill="none" stroke="#b45309" stroke-width="3" marker-end="url(#a1)"/>
+<polyline points="1174,192 1174,266 349,266 349,384" fill="none" stroke="#46617e" stroke-width="2" marker-end="url(#a0)"/>
+<polyline points="1342,192 1342,677" fill="none" stroke="#46617e" stroke-width="2" marker-end="url(#a0)"/>
+<text x="101" y="246" font-size="12" font-weight="600" fill="#91420a" text-anchor="middle">Формирует черновик</text>
+<text x="760" y="252" font-size="12" font-weight="600" fill="#233c59" text-anchor="middle">Ищет свободное время и записывается на занятие</text>
+<text x="1227" y="382" font-size="12" font-weight="600" fill="#233c59" text-anchor="middle">Отвечает на предложения</text>
+<text x="1227" y="399" font-size="12" font-weight="600" fill="#233c59" text-anchor="middle">и подтверждает посещения</text>
+</svg>
